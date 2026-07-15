@@ -1,0 +1,2 @@
+C:\Users\Lenovo\AppData\Local\Temporary Projects\EXXAMS\bin\Debug\EXXAMS.exe.config
+C:\Users\Lenovo\Desktop\VISUALBASICS\EXXAMS\EXXAMS\bin\Debug\EXXAMS.exe.config
